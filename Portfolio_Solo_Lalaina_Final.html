@@ -1,0 +1,1587 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solo Lalaina Rakotonirina - Portfolio Professionnel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0a3d62;
+            --secondary: #e74c3c;
+            --accent: #f39c12;
+            --dark: #1a1a2e;
+            --light: #f8f9fa;
+            --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Work Sans', sans-serif;
+            color: var(--dark);
+            overflow-x: hidden;
+            background: var(--light);
+        }
+
+        /* Animated background */
+        .bg-shapes {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            overflow: hidden;
+        }
+
+        .shape {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(60px);
+            opacity: 0.1;
+            animation: float 20s infinite ease-in-out;
+        }
+
+        .shape1 {
+            width: 400px;
+            height: 400px;
+            background: var(--gradient-1);
+            top: -100px;
+            left: -100px;
+            animation-delay: 0s;
+        }
+
+        .shape2 {
+            width: 300px;
+            height: 300px;
+            background: var(--gradient-2);
+            top: 50%;
+            right: -100px;
+            animation-delay: 5s;
+        }
+
+        .shape3 {
+            width: 500px;
+            height: 500px;
+            background: var(--gradient-3);
+            bottom: -150px;
+            left: 30%;
+            animation-delay: 10s;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translate(0, 0) scale(1);
+            }
+            33% {
+                transform: translate(100px, -100px) scale(1.1);
+            }
+            66% {
+                transform: translate(-50px, 100px) scale(0.9);
+            }
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 1.5rem 5%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+            animation: slideDown 0.6s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        nav .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--primary);
+            letter-spacing: -1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--secondary);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 120px 5% 80px;
+        }
+
+        .hero-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .hero-content {
+            animation: fadeInLeft 1s ease-out;
+        }
+
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .hero-subtitle {
+            color: var(--secondary);
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 1rem;
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.5rem;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+
+        .hero-title span {
+            background: var(--gradient-2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-description {
+            font-size: 1.25rem;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 2rem;
+        }
+
+        .quote-box {
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+            border-left: 4px solid var(--secondary);
+            padding: 1.5rem;
+            margin-bottom: 2.5rem;
+            border-radius: 10px;
+        }
+
+        .quote-box p {
+            font-style: italic;
+            font-size: 1.1rem;
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .quote-author {
+            font-weight: 600;
+            color: var(--secondary);
+            font-size: 0.95rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--gradient-2);
+            color: white;
+            box-shadow: 0 10px 30px rgba(245, 87, 108, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(245, 87, 108, 0.4);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .hero-image {
+            position: relative;
+            animation: fadeInRight 1s ease-out;
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .profile-card {
+            background: white;
+            border-radius: 30px;
+            padding: 3rem;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .profile-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: var(--gradient-1);
+            opacity: 0.05;
+            border-radius: 50%;
+        }
+
+        .profile-photo-container {
+            width: 100%;
+            margin-bottom: 2rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .profile-photo {
+            width: 280px;
+            height: 280px;
+            border-radius: 20px;
+            object-fit: cover;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+            border: 5px solid white;
+            transition: transform 0.4s ease;
+        }
+
+        .profile-photo:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 20px;
+        }
+
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--primary);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: #666;
+            font-weight: 500;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 100px 5%;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .section-subtitle {
+            color: var(--secondary);
+            font-size: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: var(--primary);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .skill-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 25px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .skill-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient-1);
+            transform: scaleX(0);
+            transition: transform 0.4s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+        }
+
+        .skill-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .skill-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .skill-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .skill-description {
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .skill-bar-container {
+            background: #f0f0f0;
+            height: 8px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 0.5rem;
+        }
+
+        .skill-bar {
+            height: 100%;
+            background: var(--gradient-2);
+            border-radius: 10px;
+            transition: width 1s ease-out;
+        }
+
+        .skill-percentage {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--secondary);
+            text-align: right;
+        }
+
+        /* Portfolio Categories */
+        .portfolio-categories {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 60px;
+            flex-wrap: wrap;
+        }
+
+        .category-btn {
+            padding: 0.8rem 2rem;
+            background: white;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .category-btn:hover,
+        .category-btn.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Portfolio Grid */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .portfolio-item {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s;
+            cursor: pointer;
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .portfolio-image {
+            width: 100%;
+            height: 280px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: white;
+        }
+
+        .portfolio-content {
+            padding: 2rem;
+        }
+
+        .portfolio-category {
+            display: inline-block;
+            background: var(--gradient-2);
+            color: white;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .portfolio-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.8rem;
+        }
+
+        .portfolio-description {
+            color: #666;
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+        /* Experience Timeline */
+        .timeline {
+            position: relative;
+            padding-left: 50px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: var(--gradient-1);
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 50px;
+            margin-bottom: 60px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -58px;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            background: var(--secondary);
+            border: 4px solid white;
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px rgba(231, 76, 60, 0.2);
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .timeline-date {
+            display: inline-block;
+            background: var(--gradient-2);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-company {
+            font-size: 1.1rem;
+            color: var(--secondary);
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        .timeline-description {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .timeline-description ul {
+            margin-top: 1rem;
+            padding-left: 1.5rem;
+        }
+
+        .timeline-description li {
+            margin-bottom: 0.8rem;
+        }
+
+        /* Contact Section */
+        #contact {
+            background: linear-gradient(135deg, var(--primary) 0%, #16213e 100%);
+            color: white;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .contact-info h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 900;
+            margin-bottom: 2rem;
+        }
+
+        .contact-info p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 3rem;
+            opacity: 0.9;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s;
+        }
+
+        .contact-method:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateX(10px);
+        }
+
+        .contact-icon {
+            font-size: 2rem;
+        }
+
+        .contact-details h4 {
+            font-size: 1rem;
+            margin-bottom: 0.3rem;
+            opacity: 0.8;
+        }
+
+        .contact-details p {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .social-link {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .social-link:hover {
+            background: var(--secondary);
+            transform: translateY(-5px);
+        }
+
+        .contact-form {
+            background: white;
+            padding: 3rem;
+            border-radius: 30px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.2);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            color: var(--dark);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-family: 'Work Sans', sans-serif;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-container,
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .hero-title {
+                font-size: 3.5rem;
+            }
+
+            .nav-links {
+                gap: 1.5rem;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            .timeline {
+                padding-left: 30px;
+            }
+
+            .timeline-item {
+                padding-left: 30px;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            nav .container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 1rem;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .portfolio-categories {
+                gap: 0.5rem;
+            }
+
+            .category-btn {
+                padding: 0.6rem 1.2rem;
+                font-size: 0.9rem;
+            }
+        }
+
+        /* Scroll animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s, transform 0.8s;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Services/Expertise Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 25px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: all 0.4s;
+            border-top: 4px solid transparent;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+            border-top-color: var(--secondary);
+        }
+
+        .service-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+
+        .service-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .service-description {
+            color: #666;
+            line-height: 1.7;
+        }
+    </style>
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-shapes">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">SLR</div>
+            <ul class="nav-links">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#experience">Expérience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-subtitle">Freelance Digital • Créateur de Contenu IA • Développeur Web</div>
+                <h1 class="hero-title">
+                    Solo Lalaina<br>
+                    <span>Rakotonirina</span>
+                </h1>
+                <p class="hero-description">
+                    Freelance Digital polyvalent avec 13+ ans d'expérience en création de contenu IA, e-commerce, 
+                    développement web et community management. Expert en intelligence artificielle générative et outils 
+                    digitaux de pointe. Spécialisé dans la création de contenus visuels impactants et viraux, la gestion 
+                    de boutiques en ligne et le développement de sites web professionnels.
+                </p>
+                <div class="quote-box">
+                    <p>"Ma devise, c'est d'abord de se faire plaisir dans tout ce qu'on fait, d'être sincère et déterminé, 
+                    et d'avoir l'amour du travail bien fait."</p>
+                    <div class="quote-author">— Philippe Etchebest</div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Me Contacter</a>
+                    <a href="#portfolio" class="btn btn-outline">Voir Mon Portfolio</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card">
+                    <div class="profile-photo-container">
+                        <img src="photo_profile_solo.png" alt="Solo Lalaina Rakotonirina" class="profile-photo">
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number">13+</span>
+                            <span class="stat-label">Années d'Expérience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">Projets Réalisés</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Outils IA Maîtrisés</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Freelance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-subtitle">Ce que je vous offre</div>
+                <h2 class="section-title">Mes Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">🤖</div>
+                    <h3 class="service-title">Création de Contenu IA</h3>
+                    <p class="service-description">
+                        Production de contenus visuels et vidéos avec IA générative (images, vidéos, voix off, deepfake). 
+                        Création de modèles IA pour réseaux sociaux et plateformes spécialisées.
+                    </p>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">🛒</div>
+                    <h3 class="service-title">E-commerce & Dropshipping</h3>
+                    <p class="service-description">
+                        Gestion de boutiques Shopify et Vinted, sourcing produits, création de visuels et vidéos publicitaires, 
+                        optimisation des conversions et recherche de hooks viraux.
+                    </p>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">🌐</div>
+                    <h3 class="service-title">Développement Web</h3>
+                    <p class="service-description">
+                        Création de sites web pour tours opérateurs et agences immobilières avec WordPress, Elementor, 
+                        Divi. Maintenance et mise à jour de sites existants.
+                    </p>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">🎬</div>
+                    <h3 class="service-title">Production Vidéo</h3>
+                    <p class="service-description">
+                        Montage vidéo professionnel avec CapCut Pro et Adobe Premiere, création de contenus pour influenceurs 
+                        (immobilier, santé), vidéos publicitaires et contenus viraux.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-subtitle">Ce que je maîtrise</div>
+                <h2 class="section-title">Mes Compétences</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">🤖</div>
+                    <h3 class="skill-name">Intelligence Artificielle</h3>
+                    <p class="skill-description">
+                        Maîtrise avancée des outils d'IA générative : ChatGPT, Claude, Midjourney, DALL-E, Stable Diffusion, 
+                        ElevenLabs, Runway, Kling, Hygen pour création de contenus innovants.
+                    </p>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-width="90" style="width: 90%"></div>
+                    </div>
+                    <div class="skill-percentage">90%</div>
+                </div>
+
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">📱</div>
+                    <h3 class="skill-name">Réseaux Sociaux</h3>
+                    <p class="skill-description">
+                        Expertise complète dans la gestion de Facebook, Instagram, Twitter, LinkedIn et TikTok. 
+                        Création de stratégies de contenu et engagement communautaire.
+                    </p>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-width="84" style="width: 84%"></div>
+                    </div>
+                    <div class="skill-percentage">84%</div>
+                </div>
+
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">🎨</div>
+                    <h3 class="skill-name">Graphisme</h3>
+                    <p class="skill-description">
+                        Création de visuels professionnels avec Canva, Photoshop, Illustrator et Premiere Pro. 
+                        Design de logos, flyers, brochures et animations 3D.
+                    </p>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-width="75" style="width: 75%"></div>
+                    </div>
+                    <div class="skill-percentage">75%</div>
+                </div>
+
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">💻</div>
+                    <h3 class="skill-name">CMS & Web</h3>
+                    <p class="skill-description">
+                        Maîtrise de WordPress, Elementor, Divi, Astra pour la création et maintenance de sites web. 
+                        Gestion de contenu et optimisation SEO.
+                    </p>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-width="80" style="width: 80%"></div>
+                    </div>
+                    <div class="skill-percentage">80%</div>
+                </div>
+
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">🛒</div>
+                    <h3 class="skill-name">E-commerce</h3>
+                    <p class="skill-description">
+                        Gestion de boutiques Shopify et Vinted, sourcing de produits, création de visuels publicitaires 
+                        et optimisation des conversions pour maximiser les ventes.
+                    </p>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-width="85" style="width: 85%"></div>
+                    </div>
+                    <div class="skill-percentage">85%</div>
+                </div>
+
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">🎬</div>
+                    <h3 class="skill-name">Vidéo & Animation</h3>
+                    <p class="skill-description">
+                        Montage vidéo professionnel avec CapCut Pro et Adobe Premiere, animations IA, motion design 
+                        et création de contenus vidéo engageants pour réseaux sociaux.
+                    </p>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-width="88" style="width: 88%"></div>
+                    </div>
+                    <div class="skill-percentage">88%</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-subtitle">Mes réalisations</div>
+                <h2 class="section-title">Portfolio</h2>
+            </div>
+
+            <div class="portfolio-categories">
+                <button class="category-btn active" data-category="all">Tout</button>
+                <button class="category-btn" data-category="ia">IA & Contenu</button>
+                <button class="category-btn" data-category="ecommerce">E-commerce</button>
+                <button class="category-btn" data-category="web">Sites Web</button>
+                <button class="category-btn" data-category="video">Vidéo</button>
+                <button class="category-btn" data-category="graphisme">Graphisme</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- IA & Création de contenu -->
+                <div class="portfolio-item fade-in" data-category="ia">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">🤖</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">IA Générative</span>
+                        <h3 class="portfolio-title">Modèles IA pour Réseaux Sociaux</h3>
+                        <p class="portfolio-description">
+                            Création de modèles IA personnalisés pour Instagram, X, Telegram et plateformes spécialisées. 
+                            Utilisation de Midjourney, Stable Diffusion et DALL-E.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in" data-category="ia">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">🎭</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Deepfake & Animation</span>
+                        <h3 class="portfolio-title">Vidéos IA & Faceswap</h3>
+                        <p class="portfolio-description">
+                            Production de vidéos avec technologie deepfake (Akool, A2E, Higgsfield) et animations 
+                            vidéo IA (Hygen, Kling, Runway) pour contenus innovants.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in" data-category="ia">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">🎙️</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Voix Off IA</span>
+                        <h3 class="portfolio-title">Voix Synthétiques ElevenLabs</h3>
+                        <p class="portfolio-description">
+                            Création de voix off professionnelles avec ElevenLabs pour vidéos publicitaires, 
+                            contenus éducatifs et narrations de qualité studio.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- E-commerce -->
+                <div class="portfolio-item fade-in" data-category="ecommerce">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">🛍️</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Dropshipping</span>
+                        <h3 class="portfolio-title">Boutique Shopify</h3>
+                        <p class="portfolio-description">
+                            Gestion complète : sourcing produits, création de visuels publicitaires avec IA, 
+                            production de vidéos ads, recherche de hooks viraux et optimisation des conversions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in" data-category="ecommerce">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">👕</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Marketplace</span>
+                        <h3 class="portfolio-title">Boutique Vinted</h3>
+                        <p class="portfolio-description">
+                            Recherche de nouveaux produits, modification et création d'articles avec IA, 
+                            ajout et optimisation de fiches produits pour maximiser les ventes.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Vidéo & Production -->
+                <div class="portfolio-item fade-in" data-category="video">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #ff6e7f 0%, #bfe9ff 100%);">🏥</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Montage Vidéo</span>
+                        <h3 class="portfolio-title">Sage-femme Influenceuse Santé</h3>
+                        <p class="portfolio-description">
+                            Montage vidéo professionnel de contenus éducatifs sur la santé maternelle avec 
+                            CapCut Pro et Adobe Premiere pour audience engagée.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in" data-category="video">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">🏠</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Production Vidéo</span>
+                        <h3 class="portfolio-title">Influenceuse Immobilier</h3>
+                        <p class="portfolio-description">
+                            Création de vidéos professionnelles pour visites virtuelles, présentations de biens 
+                            et contenus immobiliers captivants.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in" data-category="video">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">📱</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Contenu Viral</span>
+                        <h3 class="portfolio-title">Vidéos & Photos pour Réseaux Sociaux</h3>
+                        <p class="portfolio-description">
+                            Production de contenus visuels à fort engagement pour Instagram, X, Telegram : 
+                            photos lifestyle, vidéos courtes et stories captivantes.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Sites Web -->
+                <div class="portfolio-item fade-in" data-category="web">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">✈️</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Développement Web</span>
+                        <h3 class="portfolio-title">Sites Tours Opérateurs</h3>
+                        <p class="portfolio-description">
+                            Création de sites web professionnels pour agences de voyage avec WordPress, Elementor, 
+                            système de réservation et galeries photos attractives.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in" data-category="web">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">🏢</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Sites Immobiliers</span>
+                        <h3 class="portfolio-title">Agences Immobilières</h3>
+                        <p class="portfolio-description">
+                            Développement de sites pour agences immobilières : catalogues de biens, 
+                            formulaires de contact, intégration Google Maps et optimisation SEO.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in" data-category="graphisme">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">🏘️</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Graphisme Immobilier</span>
+                        <h3 class="portfolio-title">Visuels Agence Immobilière</h3>
+                        <p class="portfolio-description">
+                            Création de contenus visuels pour réseaux sociaux d'agence immobilière : 
+                            posts promotionnels, stories, carrousels et visuels de biens.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Graphisme -->
+                <div class="portfolio-item fade-in" data-category="graphisme">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">🎨</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Design Print</span>
+                        <h3 class="portfolio-title">Supports de Communication</h3>
+                        <p class="portfolio-description">
+                            Création d'affiches, flyers, cartes de visite, books et brochures professionnelles 
+                            pour diverses entreprises avec Canva et Photoshop.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Office du Tourisme -->
+                <div class="portfolio-item fade-in" data-category="graphisme">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">🏝️</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Community Management</span>
+                        <h3 class="portfolio-title">Office Tourisme Nosy Be (2016-2024)</h3>
+                        <p class="portfolio-description">
+                            Gestion de communautés (50K+ membres), création de contenus touristiques, 
+                            modération et stratégie digitale pendant 8 ans.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-subtitle">Mon parcours professionnel</div>
+                <h2 class="section-title">Expérience</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <span class="timeline-date">Octobre 2024 - Aujourd'hui</span>
+                        <h3 class="timeline-title">Freelance Digital Polyvalent</h3>
+                        <div class="timeline-company">Indépendant • 100% Freelance</div>
+                        <div class="timeline-description">
+                            <p><strong>E-COMMERCE & DROPSHIPPING</strong></p>
+                            <ul>
+                                <li><strong>Boutique Shopify :</strong> Sourcing produits, création de visuels et vidéos publicitaires avec IA, recherche de hooks viraux pour maximiser les conversions</li>
+                                <li><strong>Boutique Vinted :</strong> Recherche de produits, modification d'articles avec IA, optimisation des fiches produits</li>
+                            </ul>
+                            
+                            <p><strong>CRÉATION DE CONTENU IA</strong></p>
+                            <ul>
+                                <li>Production de vidéos et photos virales pour Instagram, X, Telegram (plateformes OnlyFans, MYM)</li>
+                                <li>Création de modèles IA pour réseaux sociaux et sites spécialisés adultes</li>
+                                <li>Production de vidéos IA avec technologies deepfake et animation (Akool, Hygen, Kling, Runway)</li>
+                                <li>Voix off professionnelles avec ElevenLabs</li>
+                            </ul>
+                            
+                            <p><strong>PRODUCTION VIDÉO POUR INFLUENCEURS</strong></p>
+                            <ul>
+                                <li>Montage vidéo pour sage-femme influenceuse santé</li>
+                                <li>Création vidéo pour influenceuse immobilier</li>
+                                <li>Contenus visuels pour agence immobilière (réseaux sociaux)</li>
+                            </ul>
+                            
+                            <p><strong>DÉVELOPPEMENT WEB</strong></p>
+                            <ul>
+                                <li>Création de sites web pour tours opérateurs et agences immobilières</li>
+                                <li>Gestion et maintenance de sites WordPress avec Elementor, Divi, Astra</li>
+                            </ul>
+                            
+                            <p><strong>DESIGN GRAPHIQUE</strong></p>
+                            <ul>
+                                <li>Création d'affiches, flyers, cartes de visite, books et supports de communication variés</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2016 - Octobre 2024</span>
+                        <h3 class="timeline-title">Community Manager & Modérateur de Contenu</h3>
+                        <div class="timeline-company">Office Régional du Tourisme de Nosy Be</div>
+                        <div class="timeline-description">
+                            <p>Gestion complète de la présence digitale de l'Office de Tourisme avec responsabilités étendues :</p>
+                            <ul>
+                                <li>Élaboration de stratégies de communication digitale pour promouvoir la destination Nosy Be</li>
+                                <li>Animation de communautés sur Facebook, Instagram, Twitter, LinkedIn avec plus de 50 000 membres actifs</li>
+                                <li>Création de contenus visuels professionnels : vidéos promotionnelles, flyers, brochures touristiques</li>
+                                <li>Modération de contenu pour grands magazines francophones (Sud Ouest, Midi Libre, Charente Libre)</li>
+                                <li>Gestion quotidienne de plus de 10 000 interactions et commentaires</li>
+                                <li>Maintenance et mise à jour des sites web institutionnels</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2010 - 2015</span>
+                        <h3 class="timeline-title">Superviseur d'Équipe</h3>
+                        <div class="timeline-company">Web Sas Conseil</div>
+                        <div class="timeline-description">
+                            <p>Leadership et coordination d'une équipe importante avec responsabilités managériales :</p>
+                            <ul>
+                                <li>Management et coordination quotidienne d'une équipe de 18 collaborateurs</li>
+                                <li>Supervision et contrôle qualité de l'ensemble des projets de l'équipe</li>
+                                <li>Rédaction de rapports quotidiens détaillés sur les performances et activités</li>
+                                <li>Résolution proactive des problèmes techniques et organisationnels</li>
+                                <li>Formation et accompagnement des nouveaux membres de l'équipe</li>
+                                <li>Optimisation des processus de travail pour améliorer l'efficacité</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2011 - 2018</span>
+                        <h3 class="timeline-title">Modérateur de Contenu</h3>
+                        <div class="timeline-company">NETINO</div>
+                        <div class="timeline-description">
+                            <p>Modération professionnelle de contenu pour des médias d'envergure nationale :</p>
+                            <ul>
+                                <li>Modération des commentaires sur les réseaux sociaux et sites web de grands magazines français</li>
+                                <li>Veille constante sur le respect des chartes éditoriales et communautaires</li>
+                                <li>Gestion des situations de crise et des commentaires sensibles</li>
+                                <li>Collaboration étroite avec les équipes éditoriales pour maintenir la qualité des échanges</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info fade-in">
+                    <h2>Travaillons Ensemble</h2>
+                    <p>
+                        Vous avez un projet e-commerce, besoin de création de contenu IA, de vidéos professionnelles, 
+                        de développement web ou d'expertise en réseaux sociaux ? En tant que freelance digital polyvalent, 
+                        je suis disponible pour discuter de vos besoins et voir comment nous pouvons collaborer pour donner 
+                        vie à vos projets avec créativité et professionnalisme.
+                    </p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="aad884d9c5c6cbc6d9eacdc7cbc3c684c9c5c7">[email&#160;protected]</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-details">
+                                <h4>Téléphone / WhatsApp</h4>
+                                <p>+261 32 85 357 15</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">💬</div>
+                            <div class="contact-details">
+                                <h4>Skype</h4>
+                                <p>solal_s</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h4>Localisation</h4>
+                                <p>Nosy Be, Madagascar</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="LinkedIn">💼</a>
+                        <a href="#" class="social-link" title="Facebook">📘</a>
+                        <a href="#" class="social-link" title="Instagram">📷</a>
+                        <a href="#" class="social-link" title="Twitter">🐦</a>
+                    </div>
+                </div>
+                <div class="contact-form fade-in">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            Envoyer le Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Solo Lalaina Rakotonirina. Tous droits réservés.</p>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Portfolio filtering
+        const categoryButtons = document.querySelectorAll('.category-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+        categoryButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const category = button.getAttribute('data-category');
+                
+                // Update active button
+                categoryButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                
+                // Filter items
+                portfolioItems.forEach(item => {
+                    if (category === 'all' || item.getAttribute('data-category') === category) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'translateY(0)';
+                        }, 10);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'translateY(20px)';
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Merci pour votre message ! Je vous répondrai dans les plus brefs délais.');
+            this.reset();
+        });
+
+        // Animate skill bars on scroll
+        const skillBars = document.querySelectorAll('.skill-bar');
+        const skillObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const bar = entry.target;
+                    const width = bar.getAttribute('data-width');
+                    bar.style.width = width + '%';
+                }
+            });
+        }, { threshold: 0.5 });
+
+        skillBars.forEach(bar => {
+            bar.style.width = '0%';
+            skillObserver.observe(bar);
+        });
+    </script>
+</body>
+</html>
