@@ -3,7 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Solo Lalaina Rakotonirina - Portfolio Professionnel</title>
+    <title>Solo Lalaina Rakotonirina - Freelance Vidéo, Contenu IA &amp; Social Media</title>
+    <meta name="claude:search" content="Portfolio personnel d'un freelance digital : montage vidéo, contenu IA, social media et sites web. Page d'accueil avec photo et chiffres clés, galerie de réalisations clients filtrable, outils, parcours et formulaire de contact. Style CV en ligne, bleu marine et rouge.">
+    <meta name="description" content="Freelance digital : montage vidéo, contenu IA, social media, assistanat virtuel et sites web. Plus de 10 ans d'expérience, missions 100% à distance.">
+    <link rel="icon" type="image/png" href="assets/logo-rsl-512.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -123,10 +127,68 @@
 
         .logo {
             font-family: 'Playfair Display', serif;
-            font-size: 1.8rem;
-            font-weight: 900;
+            font-size: 1.45rem;
+            font-weight: 700;
             color: var(--primary);
-            letter-spacing: -1px;
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+        }
+
+        .logo-badge {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: linear-gradient(145deg, #0a3d62 0%, #1a1a2e 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 6px 16px rgba(10, 61, 98, 0.25);
+            flex: none;
+            transition: transform 0.3s;
+        }
+
+        .logo:hover .logo-badge {
+            transform: rotate(-4deg) scale(1.05);
+        }
+
+        .logo-badge img {
+            width: 36px;
+            height: auto;
+            display: block;
+        }
+
+        .card-brand {
+            position: absolute;
+            top: 1.3rem;
+            right: 1.3rem;
+            width: 64px;
+            height: 64px;
+            border-radius: 16px;
+            background: linear-gradient(145deg, #0a3d62 0%, #1a1a2e 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 24px rgba(10, 61, 98, 0.3);
+            z-index: 2;
+        }
+
+        .card-brand img {
+            width: 48px;
+            height: auto;
+        }
+
+        .footer-logo {
+            width: 74px;
+            height: auto;
+            display: block;
+            margin: 0 auto 0.8rem;
+        }
+
+        @media (max-width: 480px) {
+            .logo-text { display: none; }
         }
 
         .nav-links {
@@ -910,6 +972,40 @@
             color: #666;
             line-height: 1.7;
         }
+
+        /* ---- 2026 additions ---- */
+        .portfolio-image.has-img { background: #0f1b33; padding: 0; overflow: hidden; }
+        .portfolio-image.has-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s; }
+        .portfolio-image.has-img.portrait img { object-position: center 0%; }
+        #skills .skills-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+        .portfolio-item:hover .portfolio-image.has-img img { transform: scale(1.04); }
+        .hero-buttons { flex-wrap: wrap; }
+        .featured-client { background: white; border-radius: 24px; padding: 2.5rem; margin-bottom: 4rem; box-shadow: 0 15px 40px rgba(10,61,98,.10); border-top: 5px solid var(--secondary); }
+        .featured-tag { display: inline-block; background: var(--secondary); color: white; font-size: .8rem; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; padding: .35rem .9rem; border-radius: 30px; margin-bottom: .8rem; }
+        .featured-client h3 { font-family: 'Playfair Display', serif; font-size: 2.2rem; color: var(--primary); }
+        .featured-client h3 small { font-family: 'Work Sans', sans-serif; font-size: 1rem; color: var(--secondary); font-weight: 600; margin-left: .6rem; }
+        .featured-client p { color: #555; margin-top: .4rem; line-height: 1.6; }
+        .featured-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 1.8rem 0; }
+        .featured-kpis div { background: var(--primary); color: white; border-radius: 14px; padding: 1rem; text-align: center; }
+        .featured-kpis b { display: block; font-size: 1.6rem; color: var(--accent); font-family: 'Playfair Display', serif; }
+        .featured-kpis span { font-size: .85rem; opacity: .85; }
+        .featured-gallery { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 1rem; margin-bottom: 1.8rem; }
+        .featured-gallery figure { margin: 0; border-radius: 14px; overflow: hidden; background: #0f1b33; position: relative; aspect-ratio: 4/5; }
+        .featured-gallery figure.wide { aspect-ratio: auto; }
+        .featured-gallery img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .featured-gallery figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: .5rem .8rem; font-size: .8rem; color: white; background: linear-gradient(transparent, rgba(0,0,0,.75)); }
+        .featured-gallery figure.wide figcaption { display: none; }
+        .featured-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: .8rem 2rem; }
+        .featured-list li { position: relative; padding-left: 1.2rem; color: #444; line-height: 1.6; }
+        .featured-list li:before { content: ""; position: absolute; left: 0; top: .6rem; width: 8px; height: 8px; border-radius: 50%; background: var(--secondary); }
+        .contact-details a { color: inherit; text-decoration: none; border-bottom: 1px dashed currentColor; }
+        @media (max-width: 900px) {
+            .featured-kpis { grid-template-columns: repeat(2, 1fr); }
+            .featured-gallery { grid-template-columns: 1fr 1fr; }
+            .featured-gallery figure.wide { grid-column: 1 / -1; }
+            .featured-list { grid-template-columns: 1fr; }
+            .featured-client { padding: 1.5rem; }
+        }
     </style>
 </head>
 <body>
@@ -923,12 +1019,12 @@
     <!-- Navigation -->
     <nav>
         <div class="container">
-            <div class="logo">SLR</div>
+            <a href="#home" class="logo" aria-label="Accueil"><span class="logo-badge"><img src="assets/logo-rsl.png" alt="Logo Solo Lalaina"></span><span class="logo-text">Solo Lalaina</span></a>
             <ul class="nav-links">
                 <li><a href="#home">Accueil</a></li>
                 <li><a href="#services">Services</a></li>
-                <li><a href="#skills">Compétences</a></li>
                 <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#skills">Outils</a></li>
                 <li><a href="#experience">Expérience</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -939,48 +1035,50 @@
     <section id="home" class="hero">
         <div class="hero-container">
             <div class="hero-content">
-                <div class="hero-subtitle">Freelance Digital • Créateur de Contenu IA • Développeur Web</div>
+                <div class="hero-subtitle">Freelance Digital • Vidéo &amp; Contenu IA • Social Media • Sites Web</div>
                 <h1 class="hero-title">
                     Solo Lalaina<br>
                     <span>Rakotonirina</span>
                 </h1>
                 <p class="hero-description">
-                    Freelance Digital polyvalent avec 13+ ans d'expérience en création de contenu IA, e-commerce, 
-                    développement web et community management. Expert en intelligence artificielle générative et outils 
-                    digitaux de pointe. Spécialisé dans la création de contenus visuels impactants et viraux, la gestion 
-                    de boutiques en ligne et le développement de sites web professionnels.
+                    Plus de 10 ans d'expérience dans la communication en ligne. Je produis des visuels et des vidéos
+                    qui génèrent de l'engagement et des ventes, en combinant les outils pros (Premiere Pro, Photoshop,
+                    WordPress) et les meilleures IA génératives pour livrer vite, bien et à coût maîtrisé.
+                    Habitué à travailler à distance avec des clients français, en autonomie et sur plusieurs projets à la fois.
                 </p>
                 <div class="quote-box">
-                    <p>"Ma devise, c'est d'abord de se faire plaisir dans tout ce qu'on fait, d'être sincère et déterminé, 
+                    <p>"Ma devise, c'est d'abord de se faire plaisir dans tout ce qu'on fait, d'être sincère et déterminé,
                     et d'avoir l'amour du travail bien fait."</p>
                     <div class="quote-author">— Philippe Etchebest</div>
                 </div>
                 <div class="hero-buttons">
                     <a href="#contact" class="btn btn-primary">Me Contacter</a>
-                    <a href="#portfolio" class="btn btn-outline">Voir Mon Portfolio</a>
+                    <a href="#portfolio" class="btn btn-outline">Voir Mes Réalisations</a>
+                    <a href="CV_RAKOTONIRINA_Solo_Lalaina_2026.pdf" class="btn btn-outline" target="_blank" rel="noopener" data-noscroll>Télécharger mon CV</a>
                 </div>
             </div>
             <div class="hero-image">
                 <div class="profile-card">
+                    <div class="card-brand"><img src="assets/logo-rsl.png" alt=""></div>
                     <div class="profile-photo-container">
                         <img src="photo_profile_solo.png" alt="Solo Lalaina Rakotonirina" class="profile-photo">
                     </div>
                     <div class="stats-grid">
                         <div class="stat-item">
-                            <span class="stat-number">13+</span>
+                            <span class="stat-number">10+</span>
                             <span class="stat-label">Années d'Expérience</span>
                         </div>
                         <div class="stat-item">
-                            <span class="stat-number">200+</span>
-                            <span class="stat-label">Projets Réalisés</span>
+                            <span class="stat-number">110+</span>
+                            <span class="stat-label">Visuels Avant/Après</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100+</span>
+                            <span class="stat-label">Comptes Sociaux Gérés</span>
                         </div>
                         <div class="stat-item">
                             <span class="stat-number">15+</span>
                             <span class="stat-label">Outils IA Maîtrisés</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number">100%</span>
-                            <span class="stat-label">Freelance</span>
                         </div>
                     </div>
                 </div>
@@ -992,133 +1090,39 @@
     <section id="services">
         <div class="container">
             <div class="section-header fade-in">
-                <div class="section-subtitle">Ce que je vous offre</div>
+                <div class="section-subtitle">Ce que je fais pour vous</div>
                 <h2 class="section-title">Mes Services</h2>
             </div>
             <div class="services-grid">
                 <div class="service-card fade-in">
-                    <div class="service-icon">🤖</div>
-                    <h3 class="service-title">Création de Contenu IA</h3>
-                    <p class="service-description">
-                        Production de contenus visuels et vidéos avec IA générative (images, vidéos, voix off, deepfake). 
-                        Création de modèles IA pour réseaux sociaux et plateformes spécialisées.
-                    </p>
+                    <div class="service-icon">🎬</div>
+                    <h3 class="service-title">Montage Vidéo</h3>
+                    <p class="service-description">Vidéos longues YouTube, shorts, reels, TikTok, miniatures et sous-titres dynamiques.</p>
                 </div>
-
                 <div class="service-card fade-in">
-                    <div class="service-icon">🛒</div>
-                    <h3 class="service-title">E-commerce & Dropshipping</h3>
-                    <p class="service-description">
-                        Gestion de boutiques Shopify et Vinted, sourcing produits, création de visuels et vidéos publicitaires, 
-                        optimisation des conversions et recherche de hooks viraux.
-                    </p>
+                    <div class="service-icon">🤖</div>
+                    <h3 class="service-title">Contenu IA</h3>
+                    <p class="service-description">Images, avatars, voix off et vidéos générés par IA, intégrés à une production soignée.</p>
                 </div>
-
+                <div class="service-card fade-in">
+                    <div class="service-icon">📱</div>
+                    <h3 class="service-title">Social Media</h3>
+                    <p class="service-description">Carrousels, stratégie éditoriale, publication et planification multi-plateformes (Metricool).</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">🗂️</div>
+                    <h3 class="service-title">Assistanat Virtuel</h3>
+                    <p class="service-description">Gestion de comptes, planification, reporting et organisation de la production.</p>
+                </div>
                 <div class="service-card fade-in">
                     <div class="service-icon">🌐</div>
-                    <h3 class="service-title">Développement Web</h3>
-                    <p class="service-description">
-                        Création de sites web pour tours opérateurs et agences immobilières avec WordPress, Elementor, 
-                        Divi. Maintenance et mise à jour de sites existants.
-                    </p>
+                    <h3 class="service-title">Sites Web</h3>
+                    <p class="service-description">Création WordPress (Elementor, Divi), mises à jour et maintenance.</p>
                 </div>
-
                 <div class="service-card fade-in">
-                    <div class="service-icon">🎬</div>
-                    <h3 class="service-title">Production Vidéo</h3>
-                    <p class="service-description">
-                        Montage vidéo professionnel avec CapCut Pro et Adobe Premiere, création de contenus pour influenceurs 
-                        (immobilier, santé), vidéos publicitaires et contenus viraux.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills">
-        <div class="container">
-            <div class="section-header fade-in">
-                <div class="section-subtitle">Ce que je maîtrise</div>
-                <h2 class="section-title">Mes Compétences</h2>
-            </div>
-            <div class="skills-grid">
-                <div class="skill-card fade-in">
-                    <div class="skill-icon">🤖</div>
-                    <h3 class="skill-name">Intelligence Artificielle</h3>
-                    <p class="skill-description">
-                        Maîtrise avancée des outils d'IA générative : ChatGPT, Claude, Midjourney, DALL-E, Stable Diffusion, 
-                        ElevenLabs, Runway, Kling, Hygen pour création de contenus innovants.
-                    </p>
-                    <div class="skill-bar-container">
-                        <div class="skill-bar" data-width="90" style="width: 90%"></div>
-                    </div>
-                    <div class="skill-percentage">90%</div>
-                </div>
-
-                <div class="skill-card fade-in">
-                    <div class="skill-icon">📱</div>
-                    <h3 class="skill-name">Réseaux Sociaux</h3>
-                    <p class="skill-description">
-                        Expertise complète dans la gestion de Facebook, Instagram, Twitter, LinkedIn et TikTok. 
-                        Création de stratégies de contenu et engagement communautaire.
-                    </p>
-                    <div class="skill-bar-container">
-                        <div class="skill-bar" data-width="84" style="width: 84%"></div>
-                    </div>
-                    <div class="skill-percentage">84%</div>
-                </div>
-
-                <div class="skill-card fade-in">
-                    <div class="skill-icon">🎨</div>
-                    <h3 class="skill-name">Graphisme</h3>
-                    <p class="skill-description">
-                        Création de visuels professionnels avec Canva, Photoshop, Illustrator et Premiere Pro. 
-                        Design de logos, flyers, brochures et animations 3D.
-                    </p>
-                    <div class="skill-bar-container">
-                        <div class="skill-bar" data-width="75" style="width: 75%"></div>
-                    </div>
-                    <div class="skill-percentage">75%</div>
-                </div>
-
-                <div class="skill-card fade-in">
-                    <div class="skill-icon">💻</div>
-                    <h3 class="skill-name">CMS & Web</h3>
-                    <p class="skill-description">
-                        Maîtrise de WordPress, Elementor, Divi, Astra pour la création et maintenance de sites web. 
-                        Gestion de contenu et optimisation SEO.
-                    </p>
-                    <div class="skill-bar-container">
-                        <div class="skill-bar" data-width="80" style="width: 80%"></div>
-                    </div>
-                    <div class="skill-percentage">80%</div>
-                </div>
-
-                <div class="skill-card fade-in">
-                    <div class="skill-icon">🛒</div>
-                    <h3 class="skill-name">E-commerce</h3>
-                    <p class="skill-description">
-                        Gestion de boutiques Shopify et Vinted, sourcing de produits, création de visuels publicitaires 
-                        et optimisation des conversions pour maximiser les ventes.
-                    </p>
-                    <div class="skill-bar-container">
-                        <div class="skill-bar" data-width="85" style="width: 85%"></div>
-                    </div>
-                    <div class="skill-percentage">85%</div>
-                </div>
-
-                <div class="skill-card fade-in">
-                    <div class="skill-icon">🎬</div>
-                    <h3 class="skill-name">Vidéo & Animation</h3>
-                    <p class="skill-description">
-                        Montage vidéo professionnel avec CapCut Pro et Adobe Premiere, animations IA, motion design 
-                        et création de contenus vidéo engageants pour réseaux sociaux.
-                    </p>
-                    <div class="skill-bar-container">
-                        <div class="skill-bar" data-width="88" style="width: 88%"></div>
-                    </div>
-                    <div class="skill-percentage">88%</div>
+                    <div class="service-icon">🎨</div>
+                    <h3 class="service-title">Design &amp; E-commerce</h3>
+                    <p class="service-description">Visuels pub, fiches produits Shopify et Vinted, flyers et supports print.</p>
                 </div>
             </div>
         </div>
@@ -1132,176 +1136,217 @@
                 <h2 class="section-title">Portfolio</h2>
             </div>
 
+            <!-- Client principal -->
+            <div class="featured-client fade-in">
+                <div class="featured-head">
+                    <div>
+                        <span class="featured-tag">Client principal</span>
+                        <h3>EDILOS <small>Assistant virtuel marketing</small></h3>
+                        <p>Investissement immobilier &amp; rénovation (France) : contenu de la marque et personal branding du fondateur. Avril 2026 – aujourd'hui.</p>
+                    </div>
+                </div>
+                <div class="featured-kpis">
+                    <div><b>110+</b><span>visuels avant/après</span></div>
+                    <div><b>100+</b><span>comptes sociaux gérés</span></div>
+                    <div><b>6</b><span>plateformes</span></div>
+                    <div><b>Long + short</b><span>formats vidéo</span></div>
+                </div>
+                <div class="featured-gallery">
+                    <figure class="wide"><img src="assets/edilos-avant-apres.jpg" alt="Visuel avant/après d'un chantier de rénovation" loading="lazy"><figcaption>Avant / après de chantiers</figcaption></figure>
+                    <figure><img src="assets/edilos-carrousel-actions.jpg" alt="Carrousel Edilos : Et si on vous payait en actions ?" loading="lazy"><figcaption>Carrousel de marque</figcaption></figure>
+                    <figure><img src="assets/edilos-carrousel-dpe.jpg" alt="Carrousel personal branding : DPE G interdit à la location" loading="lazy"><figcaption>Personal branding LinkedIn</figcaption></figure>
+                    <figure><img src="assets/edilos-carrousel-loyer.jpg" alt="Carrousel personal branding : loyer jusqu'à 15 000 € d'amende" loading="lazy"><figcaption>Pédagogie immobilière</figcaption></figure>
+                </div>
+                <ul class="featured-list">
+                    <li><strong>Visuels &amp; carrousels :</strong> avant/après de chantiers, carrousels Instagram et LinkedIn, templates de posts et de miniatures selon la charte.</li>
+                    <li><strong>Montage vidéo :</strong> vidéos longues et shorts (chantiers, pédagogie immobilière : SCPI, marché), sous-titrage dynamique.</li>
+                    <li><strong>Diffusion à grande échelle :</strong> création et animation de plus de 100 comptes (Instagram, TikTok, LinkedIn, Facebook, YouTube, X), planification via Metricool.</li>
+                    <li><strong>Site web &amp; pilotage :</strong> mises à jour du site, suivi de production sur Trello, points sur Teams, IA pour scripts, visuels et voix off.</li>
+                </ul>
+            </div>
+
             <div class="portfolio-categories">
                 <button class="category-btn active" data-category="all">Tout</button>
-                <button class="category-btn" data-category="ia">IA & Contenu</button>
-                <button class="category-btn" data-category="ecommerce">E-commerce</button>
-                <button class="category-btn" data-category="web">Sites Web</button>
                 <button class="category-btn" data-category="video">Vidéo</button>
-                <button class="category-btn" data-category="graphisme">Graphisme</button>
+                <button class="category-btn" data-category="social">Social Media</button>
+                <button class="category-btn" data-category="ia">IA &amp; E-commerce</button>
+                <button class="category-btn" data-category="web">Web &amp; Print</button>
             </div>
 
             <div class="portfolio-grid">
-                <!-- IA & Création de contenu -->
-                <div class="portfolio-item fade-in" data-category="ia">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">🤖</div>
-                    <div class="portfolio-content">
-                        <span class="portfolio-category">IA Générative</span>
-                        <h3 class="portfolio-title">Modèles IA pour Réseaux Sociaux</h3>
-                        <p class="portfolio-description">
-                            Création de modèles IA personnalisés pour Instagram, X, Telegram et plateformes spécialisées. 
-                            Utilisation de Midjourney, Stable Diffusion et DALL-E.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="portfolio-item fade-in" data-category="ia">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">🎭</div>
-                    <div class="portfolio-content">
-                        <span class="portfolio-category">Deepfake & Animation</span>
-                        <h3 class="portfolio-title">Vidéos IA & Faceswap</h3>
-                        <p class="portfolio-description">
-                            Production de vidéos avec technologie deepfake (Akool, A2E, Higgsfield) et animations 
-                            vidéo IA (Hygen, Kling, Runway) pour contenus innovants.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="portfolio-item fade-in" data-category="ia">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">🎙️</div>
-                    <div class="portfolio-content">
-                        <span class="portfolio-category">Voix Off IA</span>
-                        <h3 class="portfolio-title">Voix Synthétiques ElevenLabs</h3>
-                        <p class="portfolio-description">
-                            Création de voix off professionnelles avec ElevenLabs pour vidéos publicitaires, 
-                            contenus éducatifs et narrations de qualité studio.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- E-commerce -->
-                <div class="portfolio-item fade-in" data-category="ecommerce">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">🛍️</div>
-                    <div class="portfolio-content">
-                        <span class="portfolio-category">Dropshipping</span>
-                        <h3 class="portfolio-title">Boutique Shopify</h3>
-                        <p class="portfolio-description">
-                            Gestion complète : sourcing produits, création de visuels publicitaires avec IA, 
-                            production de vidéos ads, recherche de hooks viraux et optimisation des conversions.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="portfolio-item fade-in" data-category="ecommerce">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">👕</div>
-                    <div class="portfolio-content">
-                        <span class="portfolio-category">Marketplace</span>
-                        <h3 class="portfolio-title">Boutique Vinted</h3>
-                        <p class="portfolio-description">
-                            Recherche de nouveaux produits, modification et création d'articles avec IA, 
-                            ajout et optimisation de fiches produits pour maximiser les ventes.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Vidéo & Production -->
                 <div class="portfolio-item fade-in" data-category="video">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #ff6e7f 0%, #bfe9ff 100%);">🏥</div>
+                    <div class="portfolio-image has-img"><img src="assets/youtube-humour-miniature.jpg" alt="Miniature YouTube d'une chaîne humour" loading="lazy"></div>
                     <div class="portfolio-content">
-                        <span class="portfolio-category">Montage Vidéo</span>
-                        <h3 class="portfolio-title">Sage-femme Influenceuse Santé</h3>
-                        <p class="portfolio-description">
-                            Montage vidéo professionnel de contenus éducatifs sur la santé maternelle avec 
-                            CapCut Pro et Adobe Premiere pour audience engagée.
-                        </p>
+                        <span class="portfolio-category">YouTube • 2026</span>
+                        <h3 class="portfolio-title">Chaînes YouTube Humour</h3>
+                        <p class="portfolio-description">Trois chaînes (Rire Express, L'instant Vanne, La dose du rire) : vidéos longues et shorts, miniatures, voix off et habillage graphique.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in" data-category="video">
+                    <div class="portfolio-image has-img"><img src="assets/youtube-culinaire-luna.jpg" alt="Jingle de la chaîne culinaire Le Hall de Luna" loading="lazy"></div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">YouTube • 2025–2026</span>
+                        <h3 class="portfolio-title">Chaîne YouTube Culinaire</h3>
+                        <p class="portfolio-description">Épisodes hebdomadaires, jingles, intro/outro et déclinaisons en reels.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in" data-category="social">
+                    <div class="portfolio-image has-img portrait"><img src="assets/reels-instagram.jpg" alt="Reel Instagram humour" loading="lazy"></div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Instagram • 2025</span>
+                        <h3 class="portfolio-title">Reels pour Créateur Instagram</h3>
+                        <p class="portfolio-description">Reels citations et humour, planning éditorial mensuel.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in" data-category="video">
+                    <div class="portfolio-image has-img"><img src="assets/palmhair-promo.jpg" alt="Vidéo promotionnelle Palm Hair" loading="lazy"></div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Vidéo promo • 2025</span>
+                        <h3 class="portfolio-title">Palm Hair</h3>
+                        <p class="portfolio-description">Vidéos promotionnelles format court pour les réseaux sociaux et la publicité.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in" data-category="web">
+                    <div class="portfolio-image has-img portrait"><img src="assets/lezahir-journal.jpg" alt="Couverture du journal Histoires vraies de Nosy Be" loading="lazy"></div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Contenu &amp; vidéo • 2026</span>
+                        <h3 class="portfolio-title">Le Zahir, Nosy Be</h3>
+                        <p class="portfolio-description">Contenus et vidéo animée pour le journal « Histoires vraies de Nosy Be ».</p>
                     </div>
                 </div>
 
                 <div class="portfolio-item fade-in" data-category="video">
                     <div class="portfolio-image" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">🏠</div>
                     <div class="portfolio-content">
-                        <span class="portfolio-category">Production Vidéo</span>
-                        <h3 class="portfolio-title">Influenceuse Immobilier</h3>
-                        <p class="portfolio-description">
-                            Création de vidéos professionnelles pour visites virtuelles, présentations de biens 
-                            et contenus immobiliers captivants.
-                        </p>
+                        <span class="portfolio-category">Vidéo • 2024–2025</span>
+                        <h3 class="portfolio-title">Immobilier &amp; Santé</h3>
+                        <p class="portfolio-description">Agence immobilière, influenceuse immobilier et sage-femme influenceuse : montage de contenus éducatifs et promotionnels.</p>
                     </div>
                 </div>
 
-                <div class="portfolio-item fade-in" data-category="video">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">📱</div>
+                <div class="portfolio-item fade-in" data-category="ia">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">🤖</div>
                     <div class="portfolio-content">
-                        <span class="portfolio-category">Contenu Viral</span>
-                        <h3 class="portfolio-title">Vidéos & Photos pour Réseaux Sociaux</h3>
-                        <p class="portfolio-description">
-                            Production de contenus visuels à fort engagement pour Instagram, X, Telegram : 
-                            photos lifestyle, vidéos courtes et stories captivantes.
-                        </p>
+                        <span class="portfolio-category">IA générative • 2024–2025</span>
+                        <h3 class="portfolio-title">Contenus IA pour Créateurs</h3>
+                        <p class="portfolio-description">Photos, vidéos et modèles IA pour Instagram, X et Telegram, pour attirer et fidéliser les abonnés. Voix off ElevenLabs.</p>
                     </div>
                 </div>
 
-                <!-- Sites Web -->
+                <div class="portfolio-item fade-in" data-category="ia">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">🛍️</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">E-commerce • 2025</span>
+                        <h3 class="portfolio-title">Publicités E-commerce Beauté &amp; Bien-être</h3>
+                        <p class="portfolio-description">Créatives vidéo et statiques pour Meta et TikTok, choix d'angles marketing et de hooks, pages de vente et advertorials Shopify, voix off IA.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in" data-category="ia">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);">🧶</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Shopify • 2025</span>
+                        <h3 class="portfolio-title">Boutique Univers Macramé</h3>
+                        <p class="portfolio-description">Fiches produits Shopify, visuels Canva et veille publicitaire (bibliothèque Meta Ads).</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in" data-category="ia">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);">👕</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Marketplace • 2024–2025</span>
+                        <h3 class="portfolio-title">Boutique Vinted</h3>
+                        <p class="portfolio-description">Veille des produits tendance, fiches produits créées et optimisées avec l'IA.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in" data-category="social">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%);">💬</div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Instagram • 2025</span>
+                        <h3 class="portfolio-title">Prospection &amp; Setting Instagram</h3>
+                        <p class="portfolio-description">Ciblage d'audience, messages d'accroche, scripts et suivi CRM pour une offre en affiliation.</p>
+                    </div>
+                </div>
+
                 <div class="portfolio-item fade-in" data-category="web">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">✈️</div>
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">🏡</div>
                     <div class="portfolio-content">
-                        <span class="portfolio-category">Développement Web</span>
-                        <h3 class="portfolio-title">Sites Tours Opérateurs</h3>
-                        <p class="portfolio-description">
-                            Création de sites web professionnels pour agences de voyage avec WordPress, Elementor, 
-                            système de réservation et galeries photos attractives.
-                        </p>
+                        <span class="portfolio-category">Site web • Nosy Be</span>
+                        <h3 class="portfolio-title">Home Sakalava, Nosy Be</h3>
+                        <p class="portfolio-description">Création du site WordPress, de l'hébergement à la mise en ligne.</p>
                     </div>
                 </div>
 
                 <div class="portfolio-item fade-in" data-category="web">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">🏢</div>
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">🌐</div>
                     <div class="portfolio-content">
-                        <span class="portfolio-category">Sites Immobiliers</span>
-                        <h3 class="portfolio-title">Agences Immobilières</h3>
-                        <p class="portfolio-description">
-                            Développement de sites pour agences immobilières : catalogues de biens, 
-                            formulaires de contact, intégration Google Maps et optimisation SEO.
-                        </p>
+                        <span class="portfolio-category">Sites web</span>
+                        <h3 class="portfolio-title">Tours Opérateurs &amp; Agences Immobilières</h3>
+                        <p class="portfolio-description">Création et maintenance de sites WordPress (Elementor, Divi) : catalogues, formulaires, galeries.</p>
                     </div>
                 </div>
 
-                <div class="portfolio-item fade-in" data-category="graphisme">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">🏘️</div>
+                <div class="portfolio-item fade-in" data-category="web">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">🎨</div>
                     <div class="portfolio-content">
-                        <span class="portfolio-category">Graphisme Immobilier</span>
-                        <h3 class="portfolio-title">Visuels Agence Immobilière</h3>
-                        <p class="portfolio-description">
-                            Création de contenus visuels pour réseaux sociaux d'agence immobilière : 
-                            posts promotionnels, stories, carrousels et visuels de biens.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Graphisme -->
-                <div class="portfolio-item fade-in" data-category="graphisme">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">🎨</div>
-                    <div class="portfolio-content">
-                        <span class="portfolio-category">Design Print</span>
+                        <span class="portfolio-category">Graphisme</span>
                         <h3 class="portfolio-title">Supports de Communication</h3>
-                        <p class="portfolio-description">
-                            Création d'affiches, flyers, cartes de visite, books et brochures professionnelles 
-                            pour diverses entreprises avec Canva et Photoshop.
-                        </p>
+                        <p class="portfolio-description">Affiches, flyers, cartes de visite, books et supports print.</p>
                     </div>
                 </div>
 
-                <!-- Office du Tourisme -->
-                <div class="portfolio-item fade-in" data-category="graphisme">
+                <div class="portfolio-item fade-in" data-category="social">
                     <div class="portfolio-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">🏝️</div>
                     <div class="portfolio-content">
-                        <span class="portfolio-category">Community Management</span>
-                        <h3 class="portfolio-title">Office Tourisme Nosy Be (2016-2024)</h3>
-                        <p class="portfolio-description">
-                            Gestion de communautés (50K+ membres), création de contenus touristiques, 
-                            modération et stratégie digitale pendant 8 ans.
-                        </p>
+                        <span class="portfolio-category">Community Management • 2016–2024</span>
+                        <h3 class="portfolio-title">Office du Tourisme de Nosy Be</h3>
+                        <p class="portfolio-description">Communautés de plus de 50 000 membres, vidéos promotionnelles, brochures et sites institutionnels.</p>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills / Tools Section -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-subtitle">Ce que je maîtrise</div>
+                <h2 class="section-title">Outils &amp; Compétences</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">🎬</div>
+                    <h3 class="skill-name">Vidéo &amp; Design</h3>
+                    <p class="skill-description">Premiere Pro, CapCut Pro, Photoshop, Canva, Submagic.</p>
+                    <div class="skill-bar-container"><div class="skill-bar" data-width="90" style="width: 90%"></div></div>
+                    <div class="skill-percentage">90%</div>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">🤖</div>
+                    <h3 class="skill-name">IA Générative</h3>
+                    <p class="skill-description">Midjourney, Gemini, Leonardo, Stable Diffusion, Kling, Runway, HeyGen, Higgsfield, ElevenLabs, ChatGPT, Claude.</p>
+                    <div class="skill-bar-container"><div class="skill-bar" data-width="90" style="width: 90%"></div></div>
+                    <div class="skill-percentage">90%</div>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">📱</div>
+                    <h3 class="skill-name">Réseaux Sociaux</h3>
+                    <p class="skill-description">Instagram, TikTok, LinkedIn, Facebook, YouTube, X. Planification et reporting avec Metricool.</p>
+                    <div class="skill-bar-container"><div class="skill-bar" data-width="88" style="width: 88%"></div></div>
+                    <div class="skill-percentage">88%</div>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">💻</div>
+                    <h3 class="skill-name">Web &amp; Organisation</h3>
+                    <p class="skill-description">WordPress, Elementor, Divi, Shopify, Trello, Teams.</p>
+                    <div class="skill-bar-container"><div class="skill-bar" data-width="80" style="width: 80%"></div></div>
+                    <div class="skill-percentage">80%</div>
                 </div>
             </div>
         </div>
@@ -1317,40 +1362,15 @@
             <div class="timeline">
                 <div class="timeline-item fade-in">
                     <div class="timeline-content">
-                        <span class="timeline-date">Octobre 2024 - Aujourd'hui</span>
-                        <h3 class="timeline-title">Freelance Digital Polyvalent</h3>
-                        <div class="timeline-company">Indépendant • 100% Freelance</div>
+                        <span class="timeline-date">Avril 2026 - Aujourd'hui</span>
+                        <h3 class="timeline-title">Assistant Virtuel Marketing</h3>
+                        <div class="timeline-company">EDILOS • Investissement immobilier &amp; rénovation (France)</div>
                         <div class="timeline-description">
-                            <p><strong>E-COMMERCE & DROPSHIPPING</strong></p>
                             <ul>
-                                <li><strong>Boutique Shopify :</strong> Sourcing produits, création de visuels et vidéos publicitaires avec IA, recherche de hooks viraux pour maximiser les conversions</li>
-                                <li><strong>Boutique Vinted :</strong> Recherche de produits, modification d'articles avec IA, optimisation des fiches produits</li>
-                            </ul>
-                            
-                            <p><strong>CRÉATION DE CONTENU IA</strong></p>
-                            <ul>
-                                <li>Production de vidéos et photos virales pour Instagram, X, Telegram (plateformes OnlyFans, MYM)</li>
-                                <li>Création de modèles IA pour réseaux sociaux et sites spécialisés adultes</li>
-                                <li>Production de vidéos IA avec technologies deepfake et animation (Akool, Hygen, Kling, Runway)</li>
-                                <li>Voix off professionnelles avec ElevenLabs</li>
-                            </ul>
-                            
-                            <p><strong>PRODUCTION VIDÉO POUR INFLUENCEURS</strong></p>
-                            <ul>
-                                <li>Montage vidéo pour sage-femme influenceuse santé</li>
-                                <li>Création vidéo pour influenceuse immobilier</li>
-                                <li>Contenus visuels pour agence immobilière (réseaux sociaux)</li>
-                            </ul>
-                            
-                            <p><strong>DÉVELOPPEMENT WEB</strong></p>
-                            <ul>
-                                <li>Création de sites web pour tours opérateurs et agences immobilières</li>
-                                <li>Gestion et maintenance de sites WordPress avec Elementor, Divi, Astra</li>
-                            </ul>
-                            
-                            <p><strong>DESIGN GRAPHIQUE</strong></p>
-                            <ul>
-                                <li>Création d'affiches, flyers, cartes de visite, books et supports de communication variés</li>
+                                <li>Plus de 110 visuels avant/après de chantiers, carrousels Instagram et LinkedIn</li>
+                                <li>Vidéos longues et shorts (chantiers, pédagogie immobilière), sous-titrage dynamique</li>
+                                <li>Création et animation de plus de 100 comptes sur 6 plateformes, planification via Metricool</li>
+                                <li>Mises à jour du site web, suivi de production sur Trello, IA pour scripts, visuels et voix off</li>
                             </ul>
                         </div>
                     </div>
@@ -1358,37 +1378,45 @@
 
                 <div class="timeline-item fade-in">
                     <div class="timeline-content">
-                        <span class="timeline-date">2016 - Octobre 2024</span>
-                        <h3 class="timeline-title">Community Manager & Modérateur de Contenu</h3>
+                        <span class="timeline-date">Octobre 2024 - Aujourd'hui</span>
+                        <h3 class="timeline-title">Freelance Digital</h3>
+                        <div class="timeline-company">Indépendant • 100% à distance</div>
+                        <div class="timeline-description">
+                            <p><strong>CLIENTS 2025 – 2026</strong></p>
+                            <ul>
+                                <li><strong>Chaînes YouTube humour (3 chaînes) :</strong> vidéos longues et shorts, miniatures, voix off, habillage</li>
+                                <li><strong>Chaîne YouTube culinaire :</strong> épisodes hebdo, jingles, intro/outro, déclinaisons reels</li>
+                                <li><strong>Créateur Instagram :</strong> reels citations et humour, planning éditorial mensuel</li>
+                                <li><strong>Palm Hair :</strong> vidéos promotionnelles</li>
+                                <li><strong>E-commerce beauté &amp; bien-être :</strong> créatives Meta/TikTok, angles marketing, pages de vente et advertorials</li>
+                                <li><strong>Univers Macramé :</strong> fiches produits Shopify et visuels</li>
+                                <li><strong>Setting Instagram :</strong> ciblage, messages d'accroche, scripts et CRM</li>
+                                <li><strong>Montage pour créateurs :</strong> vidéos Instagram, validation sur Frame.io, livraison Drive</li>
+                                <li><strong>Le Zahir, Nosy Be :</strong> contenus et vidéo animée pour le journal « Histoires vraies de Nosy Be »</li>
+                            </ul>
+                            <p><strong>MISSIONS 2024 – 2025</strong></p>
+                            <ul>
+                                <li>Immobilier &amp; santé : agence immobilière, influenceuse immobilier, sage-femme influenceuse</li>
+                                <li>Contenus IA (photos, vidéos, modèles IA) pour créateurs sur Instagram, X et Telegram</li>
+                                <li>E-commerce Shopify et boutique Vinted : sourcing, visuels pub, fiches produits optimisées avec l'IA</li>
+                                <li>Sites web : Home Sakalava (Nosy Be), tours opérateurs et agences immobilières ; graphisme print</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2016 - 2024</span>
+                        <h3 class="timeline-title">Community Manager &amp; Modérateur</h3>
                         <div class="timeline-company">Office Régional du Tourisme de Nosy Be</div>
                         <div class="timeline-description">
-                            <p>Gestion complète de la présence digitale de l'Office de Tourisme avec responsabilités étendues :</p>
                             <ul>
-                                <li>Élaboration de stratégies de communication digitale pour promouvoir la destination Nosy Be</li>
-                                <li>Animation de communautés sur Facebook, Instagram, Twitter, LinkedIn avec plus de 50 000 membres actifs</li>
-                                <li>Création de contenus visuels professionnels : vidéos promotionnelles, flyers, brochures touristiques</li>
-                                <li>Modération de contenu pour grands magazines francophones (Sud Ouest, Midi Libre, Charente Libre)</li>
-                                <li>Gestion quotidienne de plus de 10 000 interactions et commentaires</li>
+                                <li>Stratégie de communication digitale pour promouvoir la destination Nosy Be</li>
+                                <li>Animation de communautés Facebook, Instagram, X et LinkedIn (plus de 50 000 membres)</li>
+                                <li>Vidéos promotionnelles, flyers et brochures touristiques</li>
                                 <li>Maintenance et mise à jour des sites web institutionnels</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item fade-in">
-                    <div class="timeline-content">
-                        <span class="timeline-date">2010 - 2015</span>
-                        <h3 class="timeline-title">Superviseur d'Équipe</h3>
-                        <div class="timeline-company">Web Sas Conseil</div>
-                        <div class="timeline-description">
-                            <p>Leadership et coordination d'une équipe importante avec responsabilités managériales :</p>
-                            <ul>
-                                <li>Management et coordination quotidienne d'une équipe de 18 collaborateurs</li>
-                                <li>Supervision et contrôle qualité de l'ensemble des projets de l'équipe</li>
-                                <li>Rédaction de rapports quotidiens détaillés sur les performances et activités</li>
-                                <li>Résolution proactive des problèmes techniques et organisationnels</li>
-                                <li>Formation et accompagnement des nouveaux membres de l'équipe</li>
-                                <li>Optimisation des processus de travail pour améliorer l'efficacité</li>
+                                <li>Modération pour de grands titres de presse (Sud Ouest, Midi Libre, Charente Libre)</li>
                             </ul>
                         </div>
                     </div>
@@ -1400,13 +1428,18 @@
                         <h3 class="timeline-title">Modérateur de Contenu</h3>
                         <div class="timeline-company">NETINO</div>
                         <div class="timeline-description">
-                            <p>Modération professionnelle de contenu pour des médias d'envergure nationale :</p>
-                            <ul>
-                                <li>Modération des commentaires sur les réseaux sociaux et sites web de grands magazines français</li>
-                                <li>Veille constante sur le respect des chartes éditoriales et communautaires</li>
-                                <li>Gestion des situations de crise et des commentaires sensibles</li>
-                                <li>Collaboration étroite avec les équipes éditoriales pour maintenir la qualité des échanges</li>
-                            </ul>
+                            <p>Modération de contenus pour des médias français (plus de 10 000 interactions par jour).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2010 - 2015</span>
+                        <h3 class="timeline-title">Superviseur d'Équipe</h3>
+                        <div class="timeline-company">Web SAS Conseil</div>
+                        <div class="timeline-description">
+                            <p>Management de 18 collaborateurs et supervision qualité. Rapports quotidiens, analyse des performances, optimisation des processus.</p>
                         </div>
                     </div>
                 </div>
@@ -1421,46 +1454,31 @@
                 <div class="contact-info fade-in">
                     <h2>Travaillons Ensemble</h2>
                     <p>
-                        Vous avez un projet e-commerce, besoin de création de contenu IA, de vidéos professionnelles, 
-                        de développement web ou d'expertise en réseaux sociaux ? En tant que freelance digital polyvalent, 
-                        je suis disponible pour discuter de vos besoins et voir comment nous pouvons collaborer pour donner 
-                        vie à vos projets avec créativité et professionnalisme.
+                        Ouvert à de nouvelles missions, ponctuelles ou récurrentes, au forfait ou au mois.
+                        Montage vidéo, contenu IA, social media, assistanat virtuel ou site web : parlons de votre projet.
                     </p>
                     <div class="contact-methods">
                         <div class="contact-method">
                             <div class="contact-icon">📧</div>
                             <div class="contact-details">
                                 <h4>Email</h4>
-                                <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="aad884d9c5c6cbc6d9eacdc7cbc3c684c9c5c7">[email&#160;protected]</a></p>
+                                <p><a href="mailto:r.solals@gmail.com">r.solals@gmail.com</a></p>
                             </div>
                         </div>
                         <div class="contact-method">
                             <div class="contact-icon">📱</div>
                             <div class="contact-details">
-                                <h4>Téléphone / WhatsApp</h4>
-                                <p>+261 32 85 357 15</p>
-                            </div>
-                        </div>
-                        <div class="contact-method">
-                            <div class="contact-icon">💬</div>
-                            <div class="contact-details">
-                                <h4>Skype</h4>
-                                <p>solal_s</p>
+                                <h4>WhatsApp</h4>
+                                <p><a href="https://wa.me/261328535715" target="_blank" rel="noopener">+261 32 85 357 15</a></p>
                             </div>
                         </div>
                         <div class="contact-method">
                             <div class="contact-icon">📍</div>
                             <div class="contact-details">
                                 <h4>Localisation</h4>
-                                <p>Nosy Be, Madagascar</p>
+                                <p>Nosy Be, Madagascar • Missions 100% à distance<br>GMT+3 (Paris +2 h en hiver)</p>
                             </div>
                         </div>
-                    </div>
-                    <div class="social-links">
-                        <a href="#" class="social-link" title="LinkedIn">💼</a>
-                        <a href="#" class="social-link" title="Facebook">📘</a>
-                        <a href="#" class="social-link" title="Instagram">📷</a>
-                        <a href="#" class="social-link" title="Twitter">🐦</a>
                     </div>
                 </div>
                 <div class="contact-form fade-in">
@@ -1492,96 +1510,68 @@
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2025 Solo Lalaina Rakotonirina. Tous droits réservés.</p>
+        <img src="assets/logo-rsl.png" alt="Logo Solo Lalaina" class="footer-logo">
+        <p>&copy; 2026 Solo Lalaina Rakotonirina. Tous droits réservés.</p>
     </footer>
 
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    <script>
         // Smooth scrolling
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
-                e.preventDefault();
                 const target = document.querySelector(this.getAttribute('href'));
                 if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
                 }
             });
         });
 
         // Scroll animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
+                if (entry.isIntersecting) entry.target.classList.add('visible');
             });
-        }, observerOptions);
-
-        document.querySelectorAll('.fade-in').forEach(el => {
-            observer.observe(el);
-        });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 
         // Portfolio filtering
         const categoryButtons = document.querySelectorAll('.category-btn');
         const portfolioItems = document.querySelectorAll('.portfolio-item');
-
         categoryButtons.forEach(button => {
             button.addEventListener('click', () => {
                 const category = button.getAttribute('data-category');
-                
-                // Update active button
                 categoryButtons.forEach(btn => btn.classList.remove('active'));
                 button.classList.add('active');
-                
-                // Filter items
                 portfolioItems.forEach(item => {
                     if (category === 'all' || item.getAttribute('data-category') === category) {
                         item.style.display = 'block';
-                        setTimeout(() => {
-                            item.style.opacity = '1';
-                            item.style.transform = 'translateY(0)';
-                        }, 10);
+                        setTimeout(() => { item.style.opacity = '1'; item.style.transform = 'translateY(0)'; }, 10);
                     } else {
                         item.style.opacity = '0';
                         item.style.transform = 'translateY(20px)';
-                        setTimeout(() => {
-                            item.style.display = 'none';
-                        }, 300);
+                        setTimeout(() => { item.style.display = 'none'; }, 300);
                     }
                 });
             });
         });
 
-        // Form submission
-        document.querySelector('form').addEventListener('submit', function(e) {
+        // Form: opens the visitor's email app with the message pre-filled
+        document.querySelector('form').addEventListener('submit', function (e) {
             e.preventDefault();
-            alert('Merci pour votre message ! Je vous répondrai dans les plus brefs délais.');
-            this.reset();
+            const f = this.elements;
+            const body = `${f.message.value}\n\n${f.name.value} (${f.email.value})`;
+            window.location.href = 'mailto:r.solals@gmail.com?subject=' +
+                encodeURIComponent(f.subject.value) + '&body=' + encodeURIComponent(body);
         });
 
         // Animate skill bars on scroll
         const skillBars = document.querySelectorAll('.skill-bar');
         const skillObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    const bar = entry.target;
-                    const width = bar.getAttribute('data-width');
-                    bar.style.width = width + '%';
-                }
+                if (entry.isIntersecting) entry.target.style.width = entry.target.getAttribute('data-width') + '%';
             });
         }, { threshold: 0.5 });
-
-        skillBars.forEach(bar => {
-            bar.style.width = '0%';
-            skillObserver.observe(bar);
-        });
+        skillBars.forEach(bar => { bar.style.width = '0%'; skillObserver.observe(bar); });
     </script>
 </body>
 </html>
