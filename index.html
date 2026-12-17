@@ -1006,6 +1006,34 @@
             .featured-list { grid-template-columns: 1fr; }
             .featured-client { padding: 1.5rem; }
         }
+        /* ---- Vidéos (showreel) ---- */
+        .showreel { margin-bottom: 4rem; }
+        .showreel-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+        .showreel-head h3 { font-family: 'Playfair Display', serif; font-size: 2rem; color: var(--primary); }
+        .showreel-head p { color: #555; max-width: 520px; line-height: 1.6; }
+        .showreel-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+        .video-card { background: white; border-radius: 18px; overflow: hidden; box-shadow: 0 10px 30px rgba(10,61,98,.10); cursor: pointer; transition: transform .3s, box-shadow .3s; border: 0; padding: 0; text-align: left; font: inherit; color: inherit; display: flex; flex-direction: column; }
+        .video-card:hover, .video-card:focus-visible { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(10,61,98,.18); outline: none; }
+        .video-thumb { position: relative; aspect-ratio: 4/5; background: var(--primary) center/cover no-repeat; display: flex; align-items: center; justify-content: center; }
+        .video-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+        .video-thumb:after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 55%, rgba(0,0,0,.55)); }
+        .video-play { position: relative; z-index: 1; width: 64px; height: 64px; border-radius: 50%; background: var(--secondary); display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px rgba(231,76,60,.45); transition: transform .3s; }
+        .video-card:hover .video-play { transform: scale(1.1); }
+        .video-play:before { content: ""; margin-left: 5px; border-style: solid; border-width: 12px 0 12px 20px; border-color: transparent transparent transparent white; }
+        .video-format { position: absolute; z-index: 1; top: .8rem; left: .8rem; background: rgba(255,255,255,.92); color: var(--primary); font-size: .72rem; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; padding: .3rem .7rem; border-radius: 30px; }
+        .video-info { padding: 1rem 1.1rem 1.2rem; }
+        .video-info .portfolio-category { margin-bottom: .4rem; }
+        .video-info h4 { font-family: 'Playfair Display', serif; font-size: 1.15rem; color: var(--primary); margin-bottom: .3rem; }
+        .video-info p { font-size: .88rem; color: #666; line-height: 1.5; }
+        .video-modal { position: fixed; inset: 0; z-index: 2000; background: rgba(10,15,30,.88); display: none; align-items: center; justify-content: center; padding: 1.5rem; }
+        .video-modal.open { display: flex; }
+        .video-modal-box { position: relative; width: min(1000px, 100%); aspect-ratio: 16/9; max-height: 85vh; background: #000; border-radius: 14px; overflow: hidden; }
+        .video-modal-box.vertical { width: auto; height: min(85vh, 760px); aspect-ratio: 9/16; }
+        .video-modal-box iframe { width: 100%; height: 100%; border: 0; display: block; }
+        .video-modal-close { position: absolute; top: 1rem; right: 1rem; width: 44px; height: 44px; border-radius: 50%; border: 0; background: white; color: var(--primary); font-size: 1.6rem; line-height: 1; cursor: pointer; }
+        .video-modal-title { position: absolute; left: 1.5rem; top: 1.2rem; color: white; font-weight: 600; max-width: calc(100% - 6rem); }
+        @media (max-width: 1024px) { .showreel-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 520px) { .showreel-grid { grid-template-columns: 1fr; } .video-thumb { aspect-ratio: 16/10; } }
     </style>
 </head>
 <body>
@@ -1024,6 +1052,7 @@
                 <li><a href="#home">Accueil</a></li>
                 <li><a href="#services">Services</a></li>
                 <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#videos">Vidéos</a></li>
                 <li><a href="#skills">Outils</a></li>
                 <li><a href="#experience">Expérience</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -1134,6 +1163,54 @@
             <div class="section-header fade-in">
                 <div class="section-subtitle">Mes réalisations</div>
                 <h2 class="section-title">Portfolio</h2>
+            </div>
+
+            <!-- Vidéos à regarder -->
+            <div class="showreel" id="videos">
+                <div class="showreel-head fade-in">
+                    <div>
+                        <span class="featured-tag">À regarder</span>
+                        <h3>Mes vidéos</h3>
+                    </div>
+                    <p>Une sélection de montages récents, du format long YouTube au short vertical. Cliquez sur une vidéo pour la lancer.</p>
+                </div>
+                <div class="showreel-grid">
+                    <button type="button" class="video-card fade-in" data-video="1Kr8Bk9f3f8hYy72s1XNx5AakHott0b4D" data-format="vertical" data-title="Avant / après de chantier">
+                        <div class="video-thumb"><img src="https://drive.google.com/thumbnail?id=1Kr8Bk9f3f8hYy72s1XNx5AakHott0b4D&amp;sz=w640" alt="" loading="lazy" onerror="this.remove()"><span class="video-format">Reel</span><span class="video-play" aria-hidden="true"></span></div>
+                        <div class="video-info">
+                            <span class="portfolio-category">Edilos • 2026</span>
+                            <h4>Avant / après de chantier</h4>
+                            <p>Reel de rénovation pour un investisseur immobilier : rythme, transitions avant/après et sous-titres.</p>
+                        </div>
+                    </button>
+
+                    <button type="button" class="video-card fade-in" data-video="19nJBHHKlz2pCsLHNpGl6H-wzACFjLLyU" data-format="horizontal" data-title="Compilation humour">
+                        <div class="video-thumb"><img src="https://drive.google.com/thumbnail?id=19nJBHHKlz2pCsLHNpGl6H-wzACFjLLyU&amp;sz=w640" alt="" loading="lazy" onerror="this.remove()"><span class="video-format">YouTube</span><span class="video-play" aria-hidden="true"></span></div>
+                        <div class="video-info">
+                            <span class="portfolio-category">Chaîne humour • 2026</span>
+                            <h4>Compilation humour</h4>
+                            <p>Vidéo longue pour une chaîne YouTube humour : montage, habillage, titres et rythme.</p>
+                        </div>
+                    </button>
+
+                    <button type="button" class="video-card fade-in" data-video="1OW1KusAyJhdZQOVHQHxqCb-hhrpPRV5F" data-format="horizontal" data-title="Lokobe, épisode 4">
+                        <div class="video-thumb"><img src="https://drive.google.com/thumbnail?id=1OW1KusAyJhdZQOVHQHxqCb-hhrpPRV5F&amp;sz=w640" alt="" loading="lazy" onerror="this.remove()"><span class="video-format">Épisode</span><span class="video-play" aria-hidden="true"></span></div>
+                        <div class="video-info">
+                            <span class="portfolio-category">Angel's Travel • 2026</span>
+                            <h4>Lokobe, épisode 4</h4>
+                            <p>Épisode de découverte pour une agence de voyage à Nosy Be : narration, musique et habillage.</p>
+                        </div>
+                    </button>
+
+                    <button type="button" class="video-card fade-in" data-video="13cJWrn6TOoHISbsy-nmtJKhpRGXUQC0_" data-format="vertical" data-title="Excursion dans le Nord">
+                        <div class="video-thumb"><img src="https://drive.google.com/thumbnail?id=13cJWrn6TOoHISbsy-nmtJKhpRGXUQC0_&amp;sz=w640" alt="" loading="lazy" onerror="this.remove()"><span class="video-format">TikTok</span><span class="video-play" aria-hidden="true"></span></div>
+                        <div class="video-info">
+                            <span class="portfolio-category">Angel's Travel • 2026</span>
+                            <h4>Excursion dans le Nord</h4>
+                            <p>Short vertical pour TikTok et Reels : accroche en 2 secondes, cuts rapides, texte à l'écran.</p>
+                        </div>
+                    </button>
+                </div>
             </div>
 
             <!-- Client principal -->
@@ -1572,6 +1649,32 @@
             });
         }, { threshold: 0.5 });
         skillBars.forEach(bar => { bar.style.width = '0%'; skillObserver.observe(bar); });
+    </script>
+    <div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-label="Lecture vidéo">
+        <span class="video-modal-title" id="videoModalTitle"></span>
+        <button type="button" class="video-modal-close" id="videoModalClose" aria-label="Fermer">&times;</button>
+        <div class="video-modal-box" id="videoModalBox"></div>
+    </div>
+
+    <script>
+        (function () {
+            const modal = document.getElementById('videoModal');
+            const box = document.getElementById('videoModalBox');
+            const title = document.getElementById('videoModalTitle');
+            function close() { modal.classList.remove('open'); box.innerHTML = ''; document.body.style.overflow = ''; }
+            document.querySelectorAll('.video-card').forEach(function (card) {
+                card.addEventListener('click', function () {
+                    box.className = 'video-modal-box' + (card.dataset.format === 'vertical' ? ' vertical' : '');
+                    box.innerHTML = '<iframe src="https://drive.google.com/file/d/' + card.dataset.video + '/preview" allow="autoplay; fullscreen" allowfullscreen title="' + card.dataset.title + '"></iframe>';
+                    title.textContent = card.dataset.title;
+                    modal.classList.add('open');
+                    document.body.style.overflow = 'hidden';
+                });
+            });
+            document.getElementById('videoModalClose').addEventListener('click', close);
+            modal.addEventListener('click', function (e) { if (e.target === modal) close(); });
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('open')) close(); });
+        })();
     </script>
 </body>
 </html>
