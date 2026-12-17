@@ -1011,7 +1011,7 @@
         .showreel-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
         .showreel-head h3 { font-family: 'Playfair Display', serif; font-size: 2rem; color: var(--primary); }
         .showreel-head p { color: #555; max-width: 520px; line-height: 1.6; }
-        .showreel-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+        .showreel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
         .video-card { background: white; border-radius: 18px; overflow: hidden; box-shadow: 0 10px 30px rgba(10,61,98,.10); cursor: pointer; transition: transform .3s, box-shadow .3s; border: 0; padding: 0; text-align: left; font: inherit; color: inherit; display: flex; flex-direction: column; }
         .video-card:hover, .video-card:focus-visible { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(10,61,98,.18); outline: none; }
         .video-thumb { position: relative; aspect-ratio: 4/5; background: var(--primary) center/cover no-repeat; display: flex; align-items: center; justify-content: center; }
@@ -1029,7 +1029,7 @@
         .video-modal.open { display: flex; }
         .video-modal-box { position: relative; width: min(1000px, 100%); aspect-ratio: 16/9; max-height: 85vh; background: #000; border-radius: 14px; overflow: hidden; }
         .video-modal-box.vertical { width: auto; height: min(85vh, 760px); aspect-ratio: 9/16; }
-        .video-modal-box iframe { width: 100%; height: 100%; border: 0; display: block; }
+        .video-modal-box iframe, .video-modal-box video { width: 100%; height: 100%; border: 0; display: block; background: #000; }
         .video-modal-close { position: absolute; top: 1rem; right: 1rem; width: 44px; height: 44px; border-radius: 50%; border: 0; background: white; color: var(--primary); font-size: 1.6rem; line-height: 1; cursor: pointer; }
         .video-modal-title { position: absolute; left: 1.5rem; top: 1.2rem; color: white; font-weight: 600; max-width: calc(100% - 6rem); }
         @media (max-width: 1024px) { .showreel-grid { grid-template-columns: repeat(2, 1fr); } }
@@ -1172,17 +1172,36 @@
                         <span class="featured-tag">À regarder</span>
                         <h3>Mes vidéos</h3>
                     </div>
-                    <p>Une sélection de montages récents, du format long YouTube au short vertical. Cliquez sur une vidéo pour la lancer.</p>
+                    <p>Une sélection de montages récents : shorts pour un investisseur immobilier, vidéo longue YouTube, voyage et TikTok. Cliquez sur une vidéo pour la lancer.</p>
                 </div>
                 <div class="showreel-grid">
-                    <button type="button" class="video-card fade-in" data-video="1Kr8Bk9f3f8hYy72s1XNx5AakHott0b4D" data-format="vertical" data-title="Avant / après de chantier">
-                        <div class="video-thumb"><img src="https://drive.google.com/thumbnail?id=1Kr8Bk9f3f8hYy72s1XNx5AakHott0b4D&amp;sz=w640" alt="" loading="lazy" onerror="this.remove()"><span class="video-format">Reel</span><span class="video-play" aria-hidden="true"></span></div>
+                    <button type="button" class="video-card fade-in" data-src="assets/videos/edilos-budget-travaux.mp4" data-format="vertical" data-title="Budget travaux fixe">
+                        <div class="video-thumb"><img src="assets/videos/edilos-budget-travaux.jpg" alt="" loading="lazy"><span class="video-format">Short</span><span class="video-play" aria-hidden="true"></span></div>
                         <div class="video-info">
                             <span class="portfolio-category">Edilos • 2026</span>
-                            <h4>Avant / après de chantier</h4>
-                            <p>Reel de rénovation pour un investisseur immobilier : rythme, transitions avant/après et sous-titres.</p>
+                            <h4>Budget travaux fixe</h4>
+                            <p>Short de marque : interview du fondateur, plans de chantier en insert, sous-titres dynamiques.</p>
                         </div>
                     </button>
+
+                    <button type="button" class="video-card fade-in" data-src="assets/videos/edilos-loyer-amende.mp4" data-format="vertical" data-title="Loyer trop élevé : 15 000 € d’amende">
+                        <div class="video-thumb"><img src="assets/videos/edilos-loyer-amende.jpg" alt="" loading="lazy"><span class="video-format">Short + hook</span><span class="video-play" aria-hidden="true"></span></div>
+                        <div class="video-info">
+                            <span class="portfolio-category">Edilos • 2026</span>
+                            <h4>Loyer trop élevé : 15 000 € d’amende</h4>
+                            <p>Pédagogie immobilière : hook chiffré dès la première seconde, B-roll et mots-clés animés.</p>
+                        </div>
+                    </button>
+
+                    <button type="button" class="video-card fade-in" data-src="assets/videos/marvin-dette-nvidia.mp4" data-format="vertical" data-title="La dette invisible de Nvidia">
+                        <div class="video-thumb"><img src="assets/videos/marvin-dette-nvidia.jpg" alt="" loading="lazy"><span class="video-format">Short</span><span class="video-play" aria-hidden="true"></span></div>
+                        <div class="video-info">
+                            <span class="portfolio-category">Personal branding • 2026</span>
+                            <h4>La dette invisible de Nvidia</h4>
+                            <p>Vulgarisation finance pour LinkedIn et YouTube Shorts : rythme serré, accessoires et sous-titres.</p>
+                        </div>
+                    </button>
+
 
                     <button type="button" class="video-card fade-in" data-video="19nJBHHKlz2pCsLHNpGl6H-wzACFjLLyU" data-format="horizontal" data-title="Compilation humour">
                         <div class="video-thumb"><img src="https://drive.google.com/thumbnail?id=19nJBHHKlz2pCsLHNpGl6H-wzACFjLLyU&amp;sz=w640" alt="" loading="lazy" onerror="this.remove()"><span class="video-format">YouTube</span><span class="video-play" aria-hidden="true"></span></div>
@@ -1665,7 +1684,11 @@
             document.querySelectorAll('.video-card').forEach(function (card) {
                 card.addEventListener('click', function () {
                     box.className = 'video-modal-box' + (card.dataset.format === 'vertical' ? ' vertical' : '');
-                    box.innerHTML = '<iframe src="https://drive.google.com/file/d/' + card.dataset.video + '/preview" allow="autoplay; fullscreen" allowfullscreen title="' + card.dataset.title + '"></iframe>';
+                    if (card.dataset.src) {
+                        box.innerHTML = '<video src="' + card.dataset.src + '" controls autoplay playsinline></video>';
+                    } else {
+                        box.innerHTML = '<iframe src="https://drive.google.com/file/d/' + card.dataset.video + '/preview" allow="autoplay; fullscreen" allowfullscreen title="' + card.dataset.title + '"></iframe>';
+                    }
                     title.textContent = card.dataset.title;
                     modal.classList.add('open');
                     document.body.style.overflow = 'hidden';
